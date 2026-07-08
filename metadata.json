@@ -1,0 +1,6 @@
+{
+  "name": "FitLens",
+  "description": "A beginner-friendly fitness and nutrition planner that builds personalized guides starting with a single analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
